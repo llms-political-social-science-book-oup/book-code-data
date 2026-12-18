@@ -1,0 +1,33 @@
+{
+  "task": "t_cap",
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+  "condition": "extended",
+  "n_valid": 3443,
+  "n_invalid": 0,
+  "macro_f1": 0.6276,
+  "per_class_f1": {
+    "Macroeconomics": 0.5236,
+    "Civil Rights": 0.541,
+    "Health": 0.8299,
+    "Agriculture": 0.7758,
+    "Labor": 0.6859,
+    "Education": 0.7774,
+    "Environment": 0.6454,
+    "Energy": 0.8014,
+    "Immigration": 0.6135,
+    "Transportation": 0.7833,
+    "Law and Crime": 0.605,
+    "Social Welfare": 0.6166,
+    "Housing": 0.658,
+    "Domestic Commerce": 0.5055,
+    "Defense": 0.669,
+    "Technology": 0.761,
+    "Foreign Trade": 0.6602,
+    "International Affairs": 0.5267,
+    "Government Operations": 0.3963,
+    "Public Lands": 0.4393,
+    "Culture": 0.5411,
+    "Other": 0.4504
+  },
+  "wall_clock_sec": 117.5
+}

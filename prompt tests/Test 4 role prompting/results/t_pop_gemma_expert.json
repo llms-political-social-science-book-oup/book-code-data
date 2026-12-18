@@ -1,0 +1,14 @@
+{
+  "task": "t_pop",
+  "model": "google/gemma-4-31B-it",
+  "condition": "expert",
+  "n_valid": 3624,
+  "n_invalid": 0,
+  "macro_f1": 0.5979,
+  "per_class_f1": {
+    "populist": 0.6669,
+    "pluralist": 0.5377,
+    "neutral": 0.589
+  },
+  "wall_clock_sec": 167.9
+}

@@ -1,0 +1,19 @@
+{
+  "task": "t_pop",
+  "model": "google/gemma-4-31B-it",
+  "condition": "order_05",
+  "category_order": [
+    "Neutral",
+    "Pluralist",
+    "Populist"
+  ],
+  "n_valid": 3624,
+  "n_invalid": 0,
+  "macro_f1": 0.5947,
+  "per_class_f1": {
+    "populist": 0.6616,
+    "pluralist": 0.5332,
+    "neutral": 0.5892
+  },
+  "wall_clock_sec": 55.1
+}

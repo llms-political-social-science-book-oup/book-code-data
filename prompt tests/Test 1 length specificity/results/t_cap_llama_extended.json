@@ -1,0 +1,33 @@
+{
+  "task": "t_cap",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+  "condition": "extended",
+  "n_valid": 3443,
+  "n_invalid": 0,
+  "macro_f1": 0.6429,
+  "per_class_f1": {
+    "Macroeconomics": 0.5632,
+    "Civil Rights": 0.4727,
+    "Health": 0.8252,
+    "Agriculture": 0.7774,
+    "Labor": 0.6422,
+    "Education": 0.777,
+    "Environment": 0.7608,
+    "Energy": 0.8497,
+    "Immigration": 0.6396,
+    "Transportation": 0.8143,
+    "Law and Crime": 0.6005,
+    "Social Welfare": 0.5964,
+    "Housing": 0.6638,
+    "Domestic Commerce": 0.52,
+    "Defense": 0.689,
+    "Technology": 0.795,
+    "Foreign Trade": 0.6847,
+    "International Affairs": 0.4984,
+    "Government Operations": 0.435,
+    "Public Lands": 0.5156,
+    "Culture": 0.5101,
+    "Other": 0.5142
+  },
+  "wall_clock_sec": 93.5
+}

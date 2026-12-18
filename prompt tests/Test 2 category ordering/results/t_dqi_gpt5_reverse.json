@@ -1,0 +1,21 @@
+{
+  "task": "t_dqi",
+  "model": "gpt-5.5",
+  "condition": "reverse",
+  "category_order": [
+    "3",
+    "2",
+    "1",
+    "0"
+  ],
+  "n_valid": 1211,
+  "n_invalid": 0,
+  "macro_f1": 0.5378,
+  "per_class_f1": {
+    "0": 0.6296,
+    "1": 0.448,
+    "2": 0.5374,
+    "3": 0.5361
+  },
+  "wall_clock_sec": 61.7
+}

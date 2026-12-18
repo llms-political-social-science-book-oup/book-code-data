@@ -1,0 +1,15 @@
+{
+  "task": "t_dqi",
+  "model": "google/gemma-4-31B-it",
+  "condition": "minimal",
+  "n_valid": 1211,
+  "n_invalid": 0,
+  "macro_f1": 0.4982,
+  "per_class_f1": {
+    "0": 0.5867,
+    "1": 0.3212,
+    "2": 0.5805,
+    "3": 0.5042
+  },
+  "wall_clock_sec": 36.8
+}

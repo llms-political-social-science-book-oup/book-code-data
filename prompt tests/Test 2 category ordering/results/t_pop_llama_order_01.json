@@ -1,0 +1,19 @@
+{
+  "task": "t_pop",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+  "condition": "order_01",
+  "category_order": [
+    "Populist",
+    "Neutral",
+    "Pluralist"
+  ],
+  "n_valid": 3624,
+  "n_invalid": 0,
+  "macro_f1": 0.5937,
+  "per_class_f1": {
+    "populist": 0.7129,
+    "pluralist": 0.5246,
+    "neutral": 0.5435
+  },
+  "wall_clock_sec": 94.2
+}

@@ -1,0 +1,19 @@
+{
+  "task": "t_pop",
+  "model": "gpt-5.4-mini",
+  "condition": "order_05",
+  "category_order": [
+    "Neutral",
+    "Pluralist",
+    "Populist"
+  ],
+  "n_valid": 3624,
+  "n_invalid": 0,
+  "macro_f1": 0.5036,
+  "per_class_f1": {
+    "populist": 0.4588,
+    "pluralist": 0.5058,
+    "neutral": 0.546
+  },
+  "wall_clock_sec": 305.1
+}

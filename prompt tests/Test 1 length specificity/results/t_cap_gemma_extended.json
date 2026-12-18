@@ -1,0 +1,33 @@
+{
+  "task": "t_cap",
+  "model": "google/gemma-4-31B-it",
+  "condition": "extended",
+  "n_valid": 3443,
+  "n_invalid": 0,
+  "macro_f1": 0.6973,
+  "per_class_f1": {
+    "Macroeconomics": 0.5844,
+    "Civil Rights": 0.5749,
+    "Health": 0.8696,
+    "Agriculture": 0.8317,
+    "Labor": 0.7351,
+    "Education": 0.8239,
+    "Environment": 0.7635,
+    "Energy": 0.8421,
+    "Immigration": 0.6633,
+    "Transportation": 0.8315,
+    "Law and Crime": 0.6575,
+    "Social Welfare": 0.6015,
+    "Housing": 0.7286,
+    "Domestic Commerce": 0.6519,
+    "Defense": 0.7307,
+    "Technology": 0.829,
+    "Foreign Trade": 0.6791,
+    "International Affairs": 0.5237,
+    "Government Operations": 0.476,
+    "Public Lands": 0.7323,
+    "Culture": 0.6517,
+    "Other": 0.5597
+  },
+  "wall_clock_sec": 185.2
+}

@@ -1,0 +1,14 @@
+{
+  "task": "t_pop",
+  "model": "gpt-5.5",
+  "condition": "minimal",
+  "n_valid": 3624,
+  "n_invalid": 0,
+  "macro_f1": 0.5388,
+  "per_class_f1": {
+    "populist": 0.5267,
+    "pluralist": 0.532,
+    "neutral": 0.5578
+  },
+  "wall_clock_sec": 122.3
+}

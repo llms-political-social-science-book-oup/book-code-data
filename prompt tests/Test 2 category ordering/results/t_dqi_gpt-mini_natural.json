@@ -1,0 +1,21 @@
+{
+  "task": "t_dqi",
+  "model": "gpt-5.4-mini",
+  "condition": "natural",
+  "category_order": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "n_valid": 1211,
+  "n_invalid": 0,
+  "macro_f1": 0.5004,
+  "per_class_f1": {
+    "0": 0.5922,
+    "1": 0.4034,
+    "2": 0.4812,
+    "3": 0.5249
+  },
+  "wall_clock_sec": 12.4
+}

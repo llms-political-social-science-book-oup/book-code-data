@@ -1,0 +1,33 @@
+{
+  "task": "t_cap",
+  "model": "gpt-5.5",
+  "condition": "extended",
+  "n_valid": 3443,
+  "n_invalid": 0,
+  "macro_f1": 0.7039,
+  "per_class_f1": {
+    "Macroeconomics": 0.5672,
+    "Civil Rights": 0.5657,
+    "Health": 0.8425,
+    "Agriculture": 0.822,
+    "Labor": 0.7128,
+    "Education": 0.8291,
+    "Environment": 0.7848,
+    "Energy": 0.8642,
+    "Immigration": 0.6408,
+    "Transportation": 0.8643,
+    "Law and Crime": 0.6366,
+    "Social Welfare": 0.6459,
+    "Housing": 0.7045,
+    "Domestic Commerce": 0.6684,
+    "Defense": 0.7305,
+    "Technology": 0.8095,
+    "Foreign Trade": 0.7048,
+    "International Affairs": 0.6125,
+    "Government Operations": 0.5228,
+    "Public Lands": 0.7317,
+    "Culture": 0.6517,
+    "Other": 0.5728
+  },
+  "wall_clock_sec": 668.6
+}

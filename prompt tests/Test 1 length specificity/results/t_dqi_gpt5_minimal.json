@@ -1,0 +1,15 @@
+{
+  "task": "t_dqi",
+  "model": "gpt-5.5",
+  "condition": "minimal",
+  "n_valid": 1211,
+  "n_invalid": 0,
+  "macro_f1": 0.4881,
+  "per_class_f1": {
+    "0": 0.5987,
+    "1": 0.381,
+    "2": 0.4786,
+    "3": 0.494
+  },
+  "wall_clock_sec": 73.2
+}

@@ -1,0 +1,27 @@
+{
+  "task": "t_dqi",
+  "model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+  "condition": "natural",
+  "category_order": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "wall_clock_sec": 6362.3,
+  "full_sequence": {
+    "macro_f1": 0.5147,
+    "n_valid": 1211,
+    "n_invalid": 0
+  },
+  "warmup_only": {
+    "macro_f1": 0.4382,
+    "n_valid": 100,
+    "n_invalid": 0
+  },
+  "window_full_only": {
+    "macro_f1": 0.521,
+    "n_valid": 1111,
+    "n_invalid": 0
+  }
+}

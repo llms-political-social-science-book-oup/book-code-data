@@ -1,0 +1,15 @@
+{
+  "task": "t_dqi",
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+  "condition": "extended",
+  "n_valid": 1211,
+  "n_invalid": 0,
+  "macro_f1": 0.4109,
+  "per_class_f1": {
+    "0": 0.497,
+    "1": 0.3073,
+    "2": 0.3992,
+    "3": 0.4403
+  },
+  "wall_clock_sec": 98.7
+}

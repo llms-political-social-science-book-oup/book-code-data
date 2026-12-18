@@ -1,0 +1,27 @@
+{
+  "task": "t_dqi",
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+  "condition": "minimal",
+  "category_order": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "wall_clock_sec": 5267.9,
+  "full_sequence": {
+    "macro_f1": 0.4303,
+    "n_valid": 1211,
+    "n_invalid": 0
+  },
+  "warmup_only": {
+    "macro_f1": 0.3735,
+    "n_valid": 100,
+    "n_invalid": 0
+  },
+  "window_full_only": {
+    "macro_f1": 0.4273,
+    "n_valid": 1111,
+    "n_invalid": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "task": "t_pop",
+  "model": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+  "condition": "order_03",
+  "category_order": [
+    "Pluralist",
+    "Neutral",
+    "Populist"
+  ],
+  "n_valid": 3624,
+  "n_invalid": 0,
+  "macro_f1": 0.589,
+  "per_class_f1": {
+    "populist": 0.6784,
+    "pluralist": 0.5408,
+    "neutral": 0.5478
+  },
+  "wall_clock_sec": 53.5
+}
