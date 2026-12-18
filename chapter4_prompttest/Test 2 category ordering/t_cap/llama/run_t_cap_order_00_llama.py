@@ -23,7 +23,7 @@ client = OpenAI(
 )
 
 DATA_PATH = "../../../../data/parlacap/eval_subset_t_cap.xlsx"
-RESULTS_DIR = "../chapter4_prompttest/Test 2 category ordering/results"
+RESULTS_DIR = "../../results"
 os.makedirs(RESULTS_DIR, exist_ok=True)
 
 data = pd.read_excel(DATA_PATH)

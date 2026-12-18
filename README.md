@@ -78,7 +78,7 @@ Every script and notebook runs from its own folder and reads the data through re
 | `Test 4 role prompting` | 4.8 | expert or role-neutral persona (populism only) | 10 |
 | `5 evaluation outputs` | | `compute_metrics.py` and `.R`, with the performance and instability spreadsheets | |
 
-- **Run:** run each script from its own folder. It writes to the `RESULTS_DIR` set near the top, a path relative to the folder you run it from.
+- **Run:** run each script from its own folder. It writes to the test's `results/` folder, replacing the saved files of the same name.
 - **Data:** the populism and discourse-quality scripts read `eval_subset_*.xlsx` and `test3_sequence_*.xlsx` from `data/vanderveen_populism/` and `data/kostovicova_paskhalis/`.
 - **ParlaCAP:** the data are not included. Its scripts expect `eval_subset_t_cap.xlsx` (columns `doc_id`, `lang`, `text`, `label_main`) and `test3_sequence_t_cap.xlsx` (the same plus `seq_position`) in `data/parlacap/`.
 - **Saved results:** in each test's `results/` folder, with predictions (CSV) and metrics (JSON). ParlaCAP has metrics only. Test 3 has results for discourse quality with Mistral (the model in Table 4.7) and Llama.

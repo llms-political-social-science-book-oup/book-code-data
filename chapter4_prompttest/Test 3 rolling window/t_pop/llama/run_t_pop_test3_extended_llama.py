@@ -26,7 +26,7 @@ client = OpenAI(
 )
 
 DATA_PATH = "../../../../data/vanderveen_populism/test3_sequence_t_pop.xlsx"
-RESULTS_DIR = "../chapter4_prompttest/Test 3 rolling window/results"
+RESULTS_DIR = "../../results"
 os.makedirs(RESULTS_DIR, exist_ok=True)
 
 data = pd.read_excel(DATA_PATH).sort_values("seq_position").reset_index(drop=True)
