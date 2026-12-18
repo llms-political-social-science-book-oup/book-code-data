@@ -11,6 +11,7 @@ appendices/            the two workflow scripts printed in Appendices 3.A and 4.
 chapter3_encoders/     one folder per task: the notebooks that fine-tuned RoBERTa, XLM-R and BERT (Section 3.7)
 chapter4_decoders/     one folder per task: the zero-shot and few-shot scripts for the five decoders (Section 4.6),
                        the prompts (prompts/), and the QLoRA fine-tuning notebooks (qlora/, Section 4.9)
+chapter4_prompttest/   the prompt-engineering tests of Section 4.8, with their results
 chapter5_downstream/   error-structure and DSL/ensemble scripts for the three Chapter 5 tasks (Sections 5.5 and 5.6)
 data/                  the labeled text used in the book, one folder per task, with provenance and license
 results/               the per-run outputs behind every table cell, one folder per task, and the cross-dataset tables
@@ -55,7 +56,7 @@ export OPENAI_API_KEY=...      # GPT-5.5 and GPT-5.5-mini
 export HF_TOKEN=...            # gated Gemma weights, QLoRA notebooks only
 ```
 
-Every script and notebook runs from its own folder and reads the data through relative paths into `data/`. Outputs are written next to the script. The encoder notebooks need one GPU with 16 GB or more; the QLoRA notebooks need one GPU with 48 GB or more and a Hugging Face token for the gated Gemma weights; the decoder scripts and the Chapter 5 scripts need no GPU.
+Every script and notebook runs from its own folder and reads the data through relative paths into `data/`. Outputs are written next to the script (for the Section 4.8 scripts, see Chapter 4 below). The encoder notebooks need one GPU with 16 GB or more; the QLoRA notebooks need one GPU with 48 GB or more and a Hugging Face token for the gated Gemma weights; the decoder scripts and the Chapter 5 scripts need no GPU.
 
 ### Chapter 3
 
@@ -64,6 +65,24 @@ Every script and notebook runs from its own folder and reads the data through re
 ### Chapter 4
 
 `chapter4_decoders/<task>/zero_shot/` and `few_shot/` hold the 360 scripts behind the decoder table of Section 4.6: five models, two prompting conditions, three runs per cell. The prompts are in `chapter4_decoders/prompts/`. `chapter4_decoders/qlora/` holds the six QLoRA notebooks behind the table of Section 4.9. The run files are in `results/<task>/decoders/` and `results/<task>/qlora/`.
+
+#### Prompt-engineering tests (Section 4.8)
+
+`chapter4_prompttest/` holds one script per dataset, condition and model for the four prompt tests. The datasets are populism (`t_pop`), discourse quality (`t_dqi`) and ParlaCAP (`t_cap`).
+
+| Folder | Book table | What varies | Scripts |
+|---|---|---|---|
+| `Test 1 length specificity` | 4.5 | minimal or extended category definitions | 30 |
+| `Test 2 category ordering` | 4.6 | the order of the categories | 85 |
+| `Test 3 rolling window` | 4.7 | a rolling window of the model's earlier predictions | 115 |
+| `Test 4 role prompting` | 4.8 | expert or role-neutral persona (populism only) | 10 |
+| `5 evaluation outputs` | | `compute_metrics.py` and `.R`, with the performance and instability spreadsheets | |
+
+- **Run:** run each script from its own folder. It writes to the `RESULTS_DIR` set near the top, a path relative to the folder you run it from.
+- **Data:** the populism and discourse-quality scripts read `eval_subset_*.xlsx` and `test3_sequence_*.xlsx` from `data/vanderveen_populism/` and `data/kostovicova_paskhalis/`.
+- **ParlaCAP:** the data are not included. Its scripts expect `eval_subset_t_cap.xlsx` (columns `doc_id`, `lang`, `text`, `label_main`) and `test3_sequence_t_cap.xlsx` (the same plus `seq_position`) in `data/parlacap/`.
+- **Saved results:** in each test's `results/` folder, with predictions (CSV) and metrics (JSON). ParlaCAP has metrics only. Test 3 has results for discourse quality with Mistral (the model in Table 4.7) and Llama.
+- **Evaluation:** rerunning `compute_metrics` overwrites the two spreadsheets, and the ParlaCAP values that need predictions come out empty.
 
 ### Chapter 5
 
