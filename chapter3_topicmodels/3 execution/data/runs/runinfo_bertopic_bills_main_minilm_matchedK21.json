@@ -1,0 +1,14 @@
+{
+  "model": "bertopic",
+  "dataset": "bills",
+  "variant": "main_minilm_matchedK21",
+  "k_discovered": 20,
+  "seed": 20260708,
+  "outlier_share": 0.25135366201196924,
+  "wall_clock_seconds": 101.47293210029602,
+  "device": "cpu",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "min_cluster_size": 53,
+  "base_variant": "main_minilm_autoK",
+  "target_k": 21
+}

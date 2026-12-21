@@ -1,0 +1,11 @@
+{
+  "model": "stm",
+  "dataset": "bills",
+  "variant": "k100",
+  "k": 100,
+  "seed": 20260708,
+  "prevalence": "NULL",
+  "n_docs": 11422,
+  "vocab_size": 4936,
+  "wall_clock_seconds": 230.3749
+}

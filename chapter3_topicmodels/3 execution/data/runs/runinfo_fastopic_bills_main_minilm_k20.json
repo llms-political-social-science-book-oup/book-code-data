@@ -1,0 +1,10 @@
+{
+  "model": "fastopic",
+  "dataset": "bills",
+  "variant": "main_minilm_k20",
+  "k": 20,
+  "seed": 20260708,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "wall_clock_seconds": 13.274539470672607,
+  "device": "cuda"
+}

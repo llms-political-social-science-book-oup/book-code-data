@@ -1,0 +1,10 @@
+{
+  "model": "fastopic",
+  "dataset": "nyt_news",
+  "variant": "alt_mpnet_k7",
+  "k": 7,
+  "seed": 20260708,
+  "embedding_model": "all-mpnet-base-v2",
+  "wall_clock_seconds": 44.7316734790802,
+  "device": "cuda"
+}

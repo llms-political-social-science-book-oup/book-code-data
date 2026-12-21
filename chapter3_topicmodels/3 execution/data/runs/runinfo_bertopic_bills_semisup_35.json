@@ -1,0 +1,15 @@
+{
+  "model": "bertopic",
+  "dataset": "bills",
+  "variant": "semisup_35",
+  "k_discovered": 34,
+  "seed": 20260708,
+  "outlier_share": 0.22504037237579558,
+  "wall_clock_seconds": 27.215928316116333,
+  "device": "cuda",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "min_cluster_size": 53,
+  "label_fraction": 0.35,
+  "label_seed": 20260708,
+  "n_revealed": 3684
+}

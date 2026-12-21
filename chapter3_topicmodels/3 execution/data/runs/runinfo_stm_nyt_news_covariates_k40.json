@@ -1,0 +1,11 @@
+{
+  "model": "stm",
+  "dataset": "nyt_news",
+  "variant": "covariates_k40",
+  "k": 40,
+  "seed": 20260708,
+  "prevalence": "~s(year)",
+  "n_docs": 31034,
+  "vocab_size": 9127,
+  "wall_clock_seconds": 188.6976
+}

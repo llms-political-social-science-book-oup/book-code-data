@@ -1,0 +1,14 @@
+{
+  "model": "bertopic",
+  "dataset": "bills",
+  "variant": "alt_mpnet_matchedK21",
+  "k_discovered": 20,
+  "seed": 20260708,
+  "outlier_share": 0.3020803647762895,
+  "wall_clock_seconds": 553.763370513916,
+  "device": "cpu",
+  "embedding_model": "all-mpnet-base-v2",
+  "min_cluster_size": 53,
+  "base_variant": "alt_mpnet_autoK",
+  "target_k": 21
+}

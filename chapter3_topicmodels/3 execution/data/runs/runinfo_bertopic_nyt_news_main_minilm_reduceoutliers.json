@@ -1,0 +1,13 @@
+{
+  "model": "bertopic",
+  "dataset": "nyt_news",
+  "variant": "main_minilm_reduceoutliers",
+  "k_discovered": 4,
+  "seed": 20260708,
+  "outlier_share": 0.0,
+  "wall_clock_seconds": 289.31944966316223,
+  "device": "cpu",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "min_cluster_size": 155,
+  "base_variant": "main_minilm_autoK"
+}

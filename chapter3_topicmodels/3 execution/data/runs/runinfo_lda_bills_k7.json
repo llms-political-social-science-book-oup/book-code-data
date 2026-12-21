@@ -1,0 +1,10 @@
+{
+  "model": "lda",
+  "dataset": "bills",
+  "variant": "k7",
+  "k": 7,
+  "seed": 20260708,
+  "n_docs": 11422,
+  "vocab_size": 4936,
+  "wall_clock_seconds": 4.4639
+}

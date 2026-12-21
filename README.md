@@ -9,6 +9,7 @@ Data, code and per-run results for the twelve annotation tasks tested in the boo
 ```
 appendices/            the two workflow scripts printed in Appendices 3.A and 4.A, with their helper module
 chapter3_encoders/     one folder per task: the notebooks that fine-tuned RoBERTa, XLM-R and BERT (Section 3.7)
+chapter3_topicmodels/  the topic-model runs of Section 3.9 (BERTopic, FASTopic, LDA, STM), with their results
 chapter4_decoders/     one folder per task: the zero-shot and few-shot scripts for the five decoders (Section 4.6),
                        the prompts (prompts/), and the QLoRA fine-tuning notebooks (qlora/, Section 4.9)
 chapter4_prompttest/   the prompt-engineering tests of Section 4.8, with their results
@@ -61,6 +62,23 @@ Every script and notebook runs from its own folder and reads the data through re
 ### Chapter 3
 
 `chapter3_encoders/<task>/` holds the notebooks that fine-tuned the large encoder (RoBERTa-large, or XLM-RoBERTa-large for the multilingual tasks) on every task and the base encoders on seven tasks, with ten independent runs of 10-fold cross-validation. They produce the overall and per-class encoder tables of Section 3.7, including the ParlaCAP per-class table. The run files are in `results/<task>/encoders/`.
+
+#### Topic models (Section 3.9)
+
+`chapter3_topicmodels/` holds the code for the topic-model runs of Section 3.9 on two corpora, `bills` and `nyt_news`, both from the Comparative Agendas Project.
+
+| Folder | What it holds |
+|---|---|
+| `2 preprocessing/` | `2a_prep_encoders.py` prepares the text for BERTopic and FASTopic; `2b_prep_bow.R` prepares the bag-of-words input for LDA and STM |
+| `3 execution/common/` | the functions shared by the run scripts |
+| `3 execution/runs_<method>/` | one script per run: 24 BERTopic, 24 FASTopic, 12 LDA and 24 STM |
+| `3 execution/data/runs/` | the saved results of each run: document assignments (`docassign_*`), top words (`topics_*`) and a run record (`runinfo_*`) |
+
+- **Input:** not included. The preprocessing scripts read `bills.xlsx` and `nyt_news.xlsx` from `1 download data/data/clean/`. The metadata columns they expect are listed at the top of each script.
+- **Run:** run `2a` and `2b` from `2 preprocessing/`, then run any script in `3 execution/runs_<method>/` from its own folder. Each run writes to `3 execution/data/runs/`, replacing the saved files of the same name.
+- **Packages:** not in `requirements.txt`. Python: `bertopic`, `fastopic`, `sentence-transformers`, `umap-learn`, `hdbscan`, `torch`, `numpy`, `pandas`. R: `quanteda`, `stopwords`, `SnowballC`, `topicmodels`, `stm`, `tidyverse`, `tidylog`, `readxl`, `writexl`, `jsonlite`.
+- **Seed:** the scripts set the seed 20260708. The saved results come from runs on a computing cluster.
+- **Not included:** the trained topic models, the hand-labeled topics and the evaluation code.
 
 ### Chapter 4
 

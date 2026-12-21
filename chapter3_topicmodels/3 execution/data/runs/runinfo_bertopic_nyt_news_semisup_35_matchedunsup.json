@@ -1,0 +1,13 @@
+{
+  "model": "bertopic",
+  "dataset": "nyt_news",
+  "variant": "semisup_35_matchedunsup",
+  "k_discovered": 4,
+  "seed": 20260708,
+  "outlier_share": 0.001325188273699861,
+  "wall_clock_seconds": 203.7375295162201,
+  "device": "cpu",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "min_cluster_size": 155,
+  "matched_variant": "semisup_35"
+}

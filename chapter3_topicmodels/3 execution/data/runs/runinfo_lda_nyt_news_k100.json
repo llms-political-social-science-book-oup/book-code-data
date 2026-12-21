@@ -1,0 +1,10 @@
+{
+  "model": "lda",
+  "dataset": "nyt_news",
+  "variant": "k100",
+  "k": 100,
+  "seed": 20260708,
+  "n_docs": 31034,
+  "vocab_size": 9127,
+  "wall_clock_seconds": 1692.4043
+}
